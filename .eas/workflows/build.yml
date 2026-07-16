@@ -1,0 +1,7 @@
+name: Build via Compiler Mobile
+jobs:
+  build_android:
+    type: build
+    params:
+      platform: android
+      profile: production
